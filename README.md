@@ -6,7 +6,6 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-priyanshusamal.me-8B4513?style=flat-square)](https://priyanshusamal.me/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Priyanshu%20Samal-0077B5?style=flat-square)](https://linkedin.com/in/priyanshusamal)
-[![Twitter](https://img.shields.io/badge/Twitter-@PriyanshuorTexz-1DA1F2?style=flat-square)](https://twitter.com/PriyanshuorTexz)
 [![Email](https://img.shields.io/badge/Email-priyanshusamal21@gmail.com-EA4335?style=flat-square)](mailto:priyanshusamal21@gmail.com)
 
 </div>
